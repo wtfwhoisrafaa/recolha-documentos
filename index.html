@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recolha mensal de documentos para gabinetes de contabilidade | Rafael Vieira, Leiria</title>
+<meta name="description" content="Pedido mensal e lembretes automáticos aos clientes do seu gabinete de contabilidade. Documentos organizados no seu Google Drive ou OneDrive e, no dia 5, a lista de quem ainda falta.">
+<link rel="canonical" href="https://wtfwhoisrafaa.github.io/recolha-documentos/">
+<meta property="og:title" content="No dia 5, saiba que clientes ainda não enviaram os documentos">
+<meta property="og:description" content="Recolha mensal de documentos para gabinetes de contabilidade, dentro do email e do Drive do próprio gabinete.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:url" content="https://wtfwhoisrafaa.github.io/recolha-documentos/">
+<meta property="og:image" content="https://wtfwhoisrafaa.github.io/recolha-documentos/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f5c46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f5c46'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Rafael Vieira: recolha mensal de documentos para gabinetes de contabilidade","description":"Pedido mensal e lembretes automáticos aos clientes de gabinetes de contabilidade, com os documentos organizados no Google Drive ou OneDrive do gabinete.","url":"https://wtfwhoisrafaa.github.io/recolha-documentos/","image":"https://wtfwhoisrafaa.github.io/recolha-documentos/og.jpg","telephone":"+351928052044","email":"rvdigitalrafael@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Leiria","addressCountry":"PT"},"areaServed":{"@type":"Country","name":"Portugal"},"founder":{"@type":"Person","name":"Rafael Vieira"}}
+</script>
+<style>
+:root{--paper:#f7f5f0;--card:#fff;--ink:#16201c;--muted:#5d6762;--line:#e2ded5;--green:#1f5c46;--green2:#2f7d5f;--gs:#e3efe8;--amber:#a8580f;--as:#fbeedd;--dark:#11201a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0}
+.serif{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.02em}
+p{margin:0 0 14px}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-size:1rem;transition:transform .25s cubic-bezier(.2,.9,.3,1.4),box-shadow .25s;position:relative;overflow:hidden}
+.btn.main{background:var(--green);color:#fff;box-shadow:0 12px 26px -12px rgba(31,92,70,.7)}
+.btn.main:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn.main:hover:after{transform:translateX(120%)}
+.btn.alt{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn .arr{transition:transform .25s}.btn:hover .arr{transform:translateX(4px)}
+
+/* top */
+header.top{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(247,245,240,.75);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top.sc{border-color:var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--green);display:grid;place-items:center}
+#prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--green);width:0}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:clip}
+.blob{position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,#cfe4d8 0%,rgba(207,228,216,0) 70%);pointer-events:none;transform:translate(-50%,-50%);left:70%;top:40%;z-index:0;transition:left .6s ease-out,top .6s ease-out}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+h1{font-size:clamp(2.5rem,5.6vw,4.4rem);line-height:1.02}
+h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);filter:blur(8px);transition:opacity .7s,transform .9s cubic-bezier(.2,.9,.3,1.2),filter .7s}
+h1.on .w{opacity:1;transform:none;filter:none}
+h1 em{font-style:italic;color:var(--green)}
+.lead{font-size:1.15rem;color:var(--muted);margin:26px 0 30px;max-width:33em}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;font-size:.88rem;color:var(--muted)}
+.trust span{display:flex;align-items:center;gap:6px}
+/* live panel */
+.stage{perspective:1400px}
+.live{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.35);transform:rotateX(14deg) rotateY(-16deg) rotateZ(2deg);transition:transform .25s ease-out;transform-style:preserve-3d;position:relative}
+.live .hd{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#2fbf71;display:inline-block;margin-right:6px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,191,113,.6)}100%{box-shadow:0 0 0 10px rgba(47,191,113,0)}}
+.bigc{display:flex;align-items:flex-end;gap:10px;margin:10px 0 6px}
+.bigc b{font-family:"Source Serif 4",serif;font-size:3.2rem;line-height:1}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:12px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--green2));transition:width .6s}
+.lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.92rem}
+.tag{font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;transition:background .3s,color .3s}
+.tag.ok{background:var(--gs);color:var(--green)}.tag.no{background:var(--as);color:var(--amber)}
+.tag.flip{animation:flip .5s}
+@keyframes flip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}
+.doc{position:absolute;width:30px;height:38px;border:2px solid var(--green);background:#fff;border-radius:5px;font-size:8px;font-weight:800;color:var(--green);display:grid;place-items:end center;padding-bottom:4px;pointer-events:none;z-index:3}
+.note{font-size:.75rem;color:var(--muted);margin:8px 0 0}
+.float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:.82rem;font-weight:600;box-shadow:0 20px 40px -24px rgba(0,0,0,.4);animation:bob 5s ease-in-out infinite}
+.float.a{left:-36px;bottom:-26px}.float.b{right:-20px;top:-26px;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* ticker */
+.ticker{background:var(--dark);color:#e8efe9;overflow:hidden;white-space:nowrap;padding:16px 0;font-weight:600;transform:rotate(-1.2deg);margin:0 -20px}
+.ticker .tr{display:inline-flex;gap:38px;animation:tick 32s linear infinite;padding-left:38px}
+.ticker span{display:inline-flex;align-items:center;gap:10px}
+.ticker .g{color:#7fd4a6}.ticker .o{color:#f2b26b}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding:100px 0}
+h2{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.06;margin:12px 0 22px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .9s cubic-bezier(.2,.9,.3,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* problem numbers */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.num b{font-family:"Source Serif 4",serif;font-size:3rem;line-height:1;display:block;color:var(--green)}
+.num p{color:var(--muted);margin:10px 0 0;font-size:.98rem}
+
+/* sticky steps */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:stretch}
+.steps{position:relative;padding-left:34px}
+.rail{position:absolute;left:8px;top:10px;bottom:10px;width:3px;background:var(--line);border-radius:3px}
+.rail i{position:absolute;left:0;top:0;width:100%;height:0;background:var(--green);border-radius:3px}
+.step{min-height:56vh;padding:10px 0 40px;opacity:.35;transition:opacity .4s}
+.step.act{opacity:1}
+.step:before{content:"";position:absolute;left:0;width:19px;height:19px;border-radius:50%;background:var(--paper);border:3px solid var(--line);margin-top:6px;transition:border-color .3s,background .3s}
+.step.act:before{border-color:var(--green);background:var(--green)}
+.step h3{font-family:"Source Serif 4",serif;font-size:2rem;margin:6px 0 10px}
+.step p{color:var(--muted);font-size:1.05rem;max-width:28em}
+.sticky{position:sticky;top:110px}
+.screen{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;min-height:380px;box-shadow:0 40px 80px -46px rgba(0,0,0,.4);position:relative;overflow:hidden}
+.view{position:absolute;inset:26px;opacity:0;transform:translateY(24px) scale(.98);transition:opacity .5s,transform .6s cubic-bezier(.2,.9,.3,1)}
+.view.on{opacity:1;transform:none}
+.mail .h{font-size:.85rem;color:var(--muted)}
+.mail .s{font-weight:700;font-size:1.15rem;margin:10px 0}
+.mail p{font-size:.98rem;color:#333}
+.chip{display:inline-flex;gap:6px;align-items:center;background:var(--gs);color:var(--green);font-weight:700;padding:6px 10px;border-radius:8px;font-size:.85rem;margin-top:8px}
+.sendb{display:inline-block;margin-top:14px;background:var(--green);color:#fff;font-weight:700;padding:10px 18px;border-radius:10px;font-size:.95rem}
+
+/* video */
+.vwrap{perspective:1600px}
+.vframe{max-width:760px;margin:0 auto;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 60px 100px -50px rgba(0,0,0,.45);transform:rotateX(18deg) scale(.92);transform-origin:50% 100%;background:#e9e6df}
+.vframe video{display:block;width:100%;aspect-ratio:1/1;height:auto}
+
+/* includes */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .35s,box-shadow .35s}
+.box:hover{transform:translateY(-4px);box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.box h3{font-size:1.2rem;margin-bottom:14px}
+.box ul{list-style:none;margin:0;padding:0}
+.box li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+.box li:first-child{border-top:0}
+.ic{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;margin-top:2px}
+.ic.y{background:var(--gs)}.ic.n{background:#f1ece4}
+.ic path{stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .6s}
+.in .ic path{stroke-dashoffset:0}
+
+/* data dark */
+.dark{background:var(--dark);color:#e8efe9;border-radius:32px;margin:0 20px;padding:90px 0;position:relative;overflow:hidden}
+.dark h2{color:#fff}.dark .kicker{color:#7fd4a6}
+.dark .grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.dark .it{border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px;background:rgba(255,255,255,.03)}
+.dark .it b{display:block;color:#fff;margin-bottom:6px;font-size:1.05rem}
+.dark .it p{color:#b9c8bf;margin:0;font-size:.97rem}
+.lock{position:absolute;right:6%;top:60px;width:150px;opacity:.9}
+.lock .sh{transform-origin:50% 100%;animation:shk 4s ease-in-out infinite}
+@keyframes shk{0%,70%,100%{transform:translateY(0)}80%{transform:translateY(-8px)}90%{transform:translateY(0)}}
+.glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(47,125,95,.35),transparent 65%);left:-200px;bottom:-300px;animation:drift 12s ease-in-out infinite}
+@keyframes drift{50%{transform:translate(120px,-60px)}}
+
+/* price */
+.price{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:stretch}
+.pcard{background:var(--card);border:2px solid var(--green);border-radius:24px;padding:34px;position:relative;overflow:hidden}
+.pcard:before{content:"";position:absolute;inset:-2px;background:conic-gradient(from var(--a,0deg),transparent 0 80%,rgba(47,125,95,.25) 90%,transparent);animation:spin 6s linear infinite;z-index:0}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.pcard>*{position:relative;z-index:1}
+.val{font-family:"Source Serif 4",serif;font-size:4.6rem;font-weight:700;line-height:1}
+.small{font-size:.86rem;color:var(--muted)}
+.plist{list-style:none;padding:0;margin:18px 0 0}
+.plist li{padding:8px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+
+/* cta */
+.cta{text-align:center;padding:120px 0}
+.cta h2{font-size:clamp(2.4rem,6vw,4.6rem)}
+footer{padding:34px 0 50px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+
+@media (max-width:860px){.hero .wrap,.how,.two,.price{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.live{transform:none}.sticky{position:relative;top:0}.step{min-height:auto;padding-bottom:28px}.dark .grid4{grid-template-columns:1fr}.lock{display:none}.dark{margin:0 10px}.float.a{left:8px}.float.b{right:8px}.how .scol{display:none}.vframe{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv,h1 .w{opacity:1!important;transform:none!important;filter:none!important}.view{transition:none}}
+</style>
+</head>
+<body>
+<header class="top" id="top"><div class="wrap">
+  <a class="logo" href="#"><i><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Rafael Vieira</a>
+  <a class="btn alt" style="padding:9px 14px;font-size:.9rem" href="#contacto">Falar 10 minutos</a>
+</div><span id="prog"></span></header>
+
+<main>
+<div class="hero" id="hero">
+  <div class="blob" id="blob" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Para gabinetes de contabilidade</div>
+      <h1 class="serif" id="h1" style="margin-top:16px">No dia 5, saiba que clientes <em>ainda não enviaram</em> os documentos.</h1>
+      <p class="lead">Os seus clientes recebem todos os meses o pedido dos documentos e lembretes até enviarem. Os anexos ficam organizados por cliente e mês no Google Drive ou OneDrive do gabinete. A sua equipa só liga a quem falta.</p>
+      <div class="btns">
+        <a class="btn main" href="mailto:rvdigitalrafael@gmail.com?subject=Conversa%20de%2010%20minutos%20(recolha%20de%20documentos)">Marcar conversa de 10 minutos <span class="arr">→</span></a>
+        <a class="btn alt" href="#video">Ver o vídeo (46 s)</a>
+      </div>
+      <div class="trust"><span>✓ Os clientes não instalam nada</span><span>✓ Tudo na conta do gabinete</span><span>✓ Acordo RGPD por escrito</span></div>
+    </div>
+    <div class="stage">
+      <div class="live" id="live" aria-label="Exemplo animado da folha de estado, com dados fictícios">
+        <div class="hd"><span><span class="dot"></span>Documentos de novembro</span><span id="day">Dia 2</span></div>
+        <div class="bigc"><b id="lc">29</b><span style="padding-bottom:8px;font-weight:600">de 45 entregues</span></div>
+        <div class="bar"><i id="lb"></i></div>
+        <div id="rows"></div>
+        <p class="note">Exemplo com nomes e dados fictícios.</p>
+        <div class="float a">📎 extrato_novembro.pdf</div>
+        <div class="float b">🔔 Lembrete enviado a 7</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="overflow:hidden;padding:14px 0"><div class="ticker" aria-hidden="true"><div class="tr" id="tr"></div></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker rv">O problema</div>
+    <h2 class="serif rv d1">Todos os meses, a mesma corrida atrás dos mesmos clientes.</h2>
+    <p class="rv d2" style="color:var(--muted);max-width:40em;font-size:1.1rem">Pede-se por email, volta-se a pedir, liga-se. Os anexos chegam espalhados pela caixa de correio, e no fecho ainda é preciso ver à mão quem já mandou o quê.</p>
+    <div class="nums">
+      <div class="num rv"><b>Dia 1</b><p>O pedido sai sozinho, do email do gabinete, para cada cliente.</p></div>
+      <div class="num rv d1"><b>Dia 3</b><p>Lembrete automático só a quem ainda falta. Quem enviou não recebe mais nada.</p></div>
+      <div class="num rv d2"><b>Dia 5</b><p>Uma folha com o que falta a cada cliente. A equipa liga só a esses.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="kicker">Como funciona</div>
+    <h2 class="serif">Três passos, todos os meses, sem ninguém se lembrar.</h2>
+    <div class="how">
+      <div class="steps" id="steps">
+        <div class="rail"><i id="railf"></i></div>
+        <div class="step" data-v="0"><div class="kicker">Dia 1</div><h3>Pedido automático</h3><p>Cada cliente recebe, do email do gabinete, o pedido dos documentos do mês. Responde com os anexos, como já faz hoje.</p></div>
+        <div class="step" data-v="1"><div class="kicker">Dias 1 a 4</div><h3>Tudo arquivado</h3><p>Cada anexo vai para a pasta do cliente e do mês, no Google Drive ou OneDrive do gabinete. Ninguém arrasta ficheiros.</p></div>
+        <div class="step" data-v="2"><div class="kicker">Dia 3</div><h3>Lembrete só a quem falta</h3><p>Quem já enviou tudo não recebe mais nada. Quem falta recebe um lembrete com o que está em falta.</p></div>
+        <div class="step" data-v="3"><div class="kicker">Dia 5</div><h3>A lista de quem falta</h3><p>Uma folha diz quem entregou tudo e o que falta a cada um. A equipa liga só a esses, com a lista pronta.</p></div>
+      </div>
+      <div class="scol"><div class="sticky"><div class="screen">
+        <div class="view mail" id="v0"><div class="h">De: geral@gabinete-exemplo.pt · Para: Padaria do Largo, Lda</div><div class="s">Documentos de novembro</div><p>Bom dia. Pode enviar-nos, em resposta a este email, as faturas de compras e vendas e o extrato bancário de novembro? Obrigado.</p><span class="sendb">✓ Enviado a 45 clientes</span></div>
+        <div class="view" id="v1"><div class="h" style="font-size:.85rem;color:var(--muted)">Drive do gabinete › Clientes › Padaria do Largo › 2026-11</div>
+          <div class="lrow" style="margin-top:12px">📄 faturas_compras_nov.pdf<span class="tag ok">Arquivado</span></div><div class="lrow">📄 faturas_vendas_nov.pdf<span class="tag ok">Arquivado</span></div><div class="lrow">📄 extrato_novembro.pdf<span class="tag ok">Arquivado</span></div></div>
+        <div class="view mail" id="v2"><div class="h">Para: Oficina Ribeiro, Lda</div><div class="s">Lembrete: falta o extrato bancário</div><p>Bom dia. Ainda não recebemos o extrato bancário de novembro. Pode enviá-lo em resposta a este email?</p><span class="chip">🔔 Enviado só a 7 clientes</span></div>
+        <div class="view" id="v3"><div class="serif" style="font-size:3.4rem;color:var(--amber);line-height:1">7 <span style="font-size:1.4rem;color:var(--ink)">em falta</span></div>
+          <div class="lrow" style="margin-top:12px">Oficina Ribeiro, Lda<span class="tag no">Extrato bancário</span></div><div class="lrow">Transportes Lis, Unip. Lda<span class="tag no">Faturas de compras</span></div><div class="lrow">Farmácia Nova, Lda<span class="tag no">Extrato bancário</span></div><div class="lrow">Agro Batalha, Lda<span class="tag no">Faturas de vendas</span></div><p class="note">Dados fictícios.</p></div>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="video" style="padding-top:40px">
+  <div class="wrap">
+    <div style="text-align:center"><div class="kicker">Em 46 segundos</div><h2 class="serif">Veja um mês inteiro a acontecer.</h2></div>
+    <div class="vwrap"><div class="vframe" id="vframe"><video src="demo.mp4" poster="demo-capa.jpg" controls muted playsinline preload="none" aria-label="Vídeo demonstrativo com dados fictícios"></video></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Sem surpresas</div>
+    <h2 class="serif">O que inclui e o que não inclui.</h2>
+    <div class="two">
+      <div class="box rv"><h3>Inclui</h3><ul>
+        <li><span class="ic y"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#1f5c46" stroke-width="2.4" stroke-linecap="round"/></svg></span>Pedido mensal automático a cada cliente</li>
+        <li><span class="ic y"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#1f5c46" stroke-width="2.4" stroke-linecap="round"/></svg></span>Lembretes só a quem ainda não enviou</li>
+        <li><span class="ic y"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#1f5c46" stroke-width="2.4" stroke-linecap="round"/></svg></span>Anexos organizados por cliente e mês no seu Drive ou OneDrive</li>
+        <li><span class="ic y"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#1f5c46" stroke-width="2.4" stroke-linecap="round"/></svg></span>Folha de estado com as pendências no dia 5</li>
+        <li><span class="ic y"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#1f5c46" stroke-width="2.4" stroke-linecap="round"/></svg></span>Os clientes continuam a responder por email, sem contas nem apps</li>
+      </ul></div>
+      <div class="box rv d1"><h3>Não inclui</h3><ul>
+        <li><span class="ic n"><svg width="12" height="12" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="#8a8f8b" stroke-width="2.4" stroke-linecap="round"/></svg></span>Documentos enviados por WhatsApp ou em papel</li>
+        <li><span class="ic n"><svg width="12" height="12" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="#8a8f8b" stroke-width="2.4" stroke-linecap="round"/></svg></span>Leitura automática de faturas</li>
+        <li><span class="ic n"><svg width="12" height="12" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="#8a8f8b" stroke-width="2.4" stroke-linecap="round"/></svg></span>Validação fiscal</li>
+        <li><span class="ic n"><svg width="12" height="12" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="#8a8f8b" stroke-width="2.4" stroke-linecap="round"/></svg></span>Integração com o software de contabilidade</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<div class="dark">
+  <div class="glow" aria-hidden="true"></div>
+  <svg class="lock" viewBox="0 0 100 120" aria-hidden="true"><g class="sh"><path d="M28 52V36a22 22 0 0144 0v16" fill="none" stroke="#7fd4a6" stroke-width="8" stroke-linecap="round"/></g><rect x="14" y="50" width="72" height="60" rx="14" fill="#1f5c46" stroke="#7fd4a6" stroke-width="3"/><circle cx="50" cy="78" r="7" fill="#7fd4a6"/></svg>
+  <div class="wrap">
+    <div class="kicker rv">Os dados dos seus clientes</div>
+    <h2 class="serif rv d1" style="max-width:15em">Tudo fica na conta do gabinete. Sempre.</h2>
+    <div class="grid4">
+      <div class="it rv"><b>Na sua conta</b><p>Corre dentro do Google Workspace ou Microsoft 365 do gabinete. Os documentos não passam por servidores meus.</p></div>
+      <div class="it rv d1"><b>Acordo por escrito</b><p>Antes de começar, assinamos um acordo de tratamento de dados (artigo 28.º do RGPD), com os acessos explicados um a um.</p></div>
+      <div class="it rv d2"><b>Acessos mínimos</b><p>Só os necessários, e o gabinete pode retirá-los quando quiser.</p></div>
+      <div class="it rv d3"><b>Se deixar de trabalhar comigo</b><p>As pastas, os documentos e a folha ficam na sua conta, como estão.</p></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap price">
+    <div class="rv">
+      <div class="kicker">Para experimentar</div>
+      <h2 class="serif">Piloto de 15 dias, com os seus clientes.</h2>
+      <p style="color:var(--muted);font-size:1.05rem">No fim, 30 minutos de revisão com os números: quantos entregaram até ao dia 5 e quem faltou. Depois decide.</p>
+    </div>
+    <div class="pcard rv d1">
+      <div class="kicker">Piloto</div>
+      <div class="val" style="margin-top:8px"><span id="pv">0</span> €</div>
+      <div class="small">sem IVA · 15 dias · 10 a 15 clientes</div>
+      <ul class="plist">
+        <li>✓ Pedido, lembretes e arquivo a funcionar</li>
+        <li>✓ Folha de estado no dia 5</li>
+        <li>✓ Revisão final de 30 minutos</li>
+        <li>Do gabinete: 10 a 15 clientes, uma pessoa responsável e 30 minutos para arrancar</li>
+      </ul>
+      <p class="small" style="margin-top:16px">Se quiser continuar, a mensalidade depende do número de clientes e não tem fidelização. Preços sem IVA. A aplicação de IVA depende do meu enquadramento fiscal no momento da faturação.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contacto">
+  <div class="wrap">
+    <div class="kicker rv">Rafael Vieira · programador em Leiria</div>
+    <h2 class="serif rv d1">Falamos 10 minutos?</h2>
+    <p class="rv d2" style="color:var(--muted);max-width:34em;margin:0 auto 30px;font-size:1.1rem">Antes de propor qualquer coisa, quero perceber como o seu gabinete recolhe os documentos hoje.</p>
+    <div class="btns rv d3" style="justify-content:center">
+      <a class="btn main" href="mailto:rvdigitalrafael@gmail.com?subject=Conversa%20de%2010%20minutos%20(recolha%20de%20documentos)">rvdigitalrafael@gmail.com <span class="arr">→</span></a>
+      <a class="btn alt" href="tel:+351928052044">928 052 044</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Rafael Vieira · Leiria</span><span><a href="privacidade.html">Política de privacidade</a> · <a href="https://www.livroreclamacoes.pt" rel="noopener">Livro de Reclamações</a></span></div></footer>
+
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+// headline words
+const h=$('h1');h.innerHTML=h.innerHTML.replace(/(<em>.*?<\/em>)|([^\s<]+)/g,(m,em,w)=>em?em.replace(/>(.*)</,(x,t)=>'>'+t.split(' ').map(s=>`<span class="w">${s}</span>`).join(' ')+'<'):`<span class="w">${w}</span>`);
+[...h.querySelectorAll('.w')].forEach((w,i)=>w.style.transitionDelay=(i*0.06)+'s');requestAnimationFrame(()=>h.classList.add('on'));
+// header + progress
+addEventListener('scroll',()=>{$('top').classList.toggle('sc',scrollY>10);$('prog').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+// blob + tilt follow mouse
+const hero=$('hero'),live=$('live');
+hero.addEventListener('mousemove',e=>{if(RM)return;const r=hero.getBoundingClientRect();const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;$('blob').style.left=x*100+'%';$('blob').style.top=y*100+'%';if(innerWidth>860)live.style.transform=`rotateX(${10-y*12}deg) rotateY(${-22+x*20}deg) rotateZ(2deg)`});
+// live panel loop
+const names=[["Padaria do Largo, Lda","Faturas de compras"],["Oficina Ribeiro, Lda","Extrato bancário"],["Clínica Sorriso Azul, Lda","Extrato bancário"],["Transportes Lis, Unip. Lda","Faturas de compras"],["Café Central, Lda","Faturas de vendas"]];
+const rows=$('rows');names.forEach(([n,w])=>{const d=document.createElement('div');d.className='lrow';d.innerHTML=`<span>${n}</span><span class="tag no">Falta: ${w.toLowerCase()}</span>`;rows.appendChild(d)});
+let cnt=29,order=[0,2,4,3],k=0;
+function setC(){$('lc').textContent=cnt;$('lb').style.width=(cnt/45*100)+'%';$('day').textContent='Dia '+Math.min(5,2+Math.floor((cnt-29)/3))}
+setC();
+function flyDoc(target,cb){const d=document.createElement('div');d.className='doc';d.textContent='PDF';live.appendChild(d);const lr=live.getBoundingClientRect(),tr=target.getBoundingClientRect();const x1=tr.right-lr.left-60,y1=tr.top-lr.top;const x0=x1+120,y0=y1-200;
+  if(RM){d.remove();cb();return}
+  d.animate([{transform:`translate(${x0}px,${y0}px) rotate(-30deg)`,opacity:0},{transform:`translate(${(x0+x1)/2}px,${y0-40}px) rotate(-10deg)`,opacity:1,offset:.4},{transform:`translate(${x1}px,${y1}px) scale(.6)`,opacity:0}],{duration:900,easing:'cubic-bezier(.4,0,.2,1)'}).onfinish=()=>{d.remove();cb()}}
+function tick(){
+  if(k<order.length){const r=rows.children[order[k]];const t=r.lastChild;flyDoc(r,()=>{t.classList.add('flip');setTimeout(()=>{t.className='tag ok';t.innerHTML='✓ Entregue'},250);setTimeout(()=>t.classList.remove('flip'),520);cnt+=Math.round(2+Math.random()*2);setC()});k++}
+  else{setTimeout(()=>{[...rows.children].forEach((r,i)=>{const t=r.lastChild;t.className='tag no';t.textContent='Falta: '+names[i][1].toLowerCase()});cnt=29;k=0;setC()},1200)}
+}
+setInterval(tick,2000);
+// ticker
+const items=['<span class="o">● Falta extrato bancário</span>','<span class="g">✓ Faturas de novembro arquivadas</span>','<span>🔔 Lembrete enviado a 7 clientes</span>','<span class="g">✓ 38 de 45 entregues</span>','<span class="o">● Faltam faturas de compras</span>','<span>📁 Drive › Clientes › 2026-11</span>'];
+$('tr').innerHTML=(items.join('')).repeat(4);
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.rv,.box').forEach(el=>io.observe(el));
+// price count
+const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){pio.disconnect();const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1100);$('pv').textContent=Math.round(200*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};RM?$('pv').textContent=200:requestAnimationFrame(f)}}),{threshold:.5});pio.observe($('pv'));
+// sticky steps + video tilt on scroll
+const steps=[...document.querySelectorAll('.step')];
+function onScroll(){const mid=innerHeight*0.5;let act=0;steps.forEach((s,i)=>{if(s.getBoundingClientRect().top<mid)act=i});steps.forEach((s,i)=>s.classList.toggle('act',i===act));
+  document.querySelectorAll('.view').forEach((v,i)=>v.classList.toggle('on',i===act));
+  const st=$('steps').getBoundingClientRect();$('railf').style.height=Math.max(0,Math.min(100,(mid-st.top)/st.height*100))+'%';
+  if(!RM&&innerWidth>860){const vr=$('vframe').getBoundingClientRect();const p=Math.max(0,Math.min(1,(innerHeight-vr.top)/(innerHeight*0.8)));$('vframe').style.transform=`rotateX(${18*(1-p)}deg) scale(${0.92+0.08*p})`}}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>

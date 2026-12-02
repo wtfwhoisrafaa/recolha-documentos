@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wtfwhoisrafaa.github.io/recolha-documentos/sitemap.xml
